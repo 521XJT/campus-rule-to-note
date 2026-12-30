@@ -1,0 +1,12 @@
+{
+  "name": "campus-rule-to-note",
+  "version": "0.1.0",
+  "description": "非官方规则式制度转笔记演示工具（含虚构合成样本）",
+  "license": "MIT",
+  "author": "Xiaoxie",
+  "scripts": {
+    "test": "node tests/test_acceptance.js && node tests/test_public_samples.js",
+    "test:acceptance": "node tests/test_acceptance.js",
+    "test:public": "node tests/test_public_samples.js"
+  }
+}
